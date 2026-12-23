@@ -10,9 +10,9 @@
   "contact": {
     "homepage": "https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops",
     "issues": "https://github.com/bl4ckscor3/GetItTogetherDrops/issues",
-    "sources": "https://github.com/bl4ckscor3/GetItTogetherDrops/tree/1.19-fabric"
+    "sources": "https://github.com/bl4ckscor3/GetItTogetherDrops/tree/fabric/1.19"
   },
-  "license": "GPL-3.0",
+  "license": "MIT",
   "icon": "assets/getittogetherdrops/icon.png",
   "environment": "*",
   "entrypoints": {
